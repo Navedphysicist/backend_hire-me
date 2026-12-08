@@ -108,7 +108,6 @@ def create_company(
                     "solution": "Please upload a valid image file"
                 }
             )
-
         file_ext = Path(avatar.filename).suffix.lower()
         filename = f"{company_name}{file_ext}"
         folder_path = "company_avatars"

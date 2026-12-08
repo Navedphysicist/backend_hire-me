@@ -70,7 +70,7 @@ def delete_saved_job(
     current_user: DbUser = Depends(get_current_user)
 ):
     saved_job = db.query(DbSavedJob).filter(
-        DbSavedJob.id == saved_job_id,
+        DbSavedJob.job_id == saved_job_id,
         DbSavedJob.user_id == current_user.id
     ).first()
     if not saved_job:
